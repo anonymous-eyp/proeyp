@@ -33,7 +33,6 @@ The system supports:
 
 ---
 
----
 
 ## 📊 Benchmark
 
@@ -50,10 +49,7 @@ We evaluate ProEYP on a unified benchmark covering four tasks:
 ---
 
 
-## ⚙️ 环境部署
-
-### Start MongoDB
-docker compose up -d
+## ⚙️ Agent Test
 
 
 ### Agent Build
