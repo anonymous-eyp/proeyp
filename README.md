@@ -72,8 +72,8 @@ creator.create_agent(
 from core.agent_updater import AgentUpdater
 
 updater = AgentUpdater()
-updater.regenerate_prompt("huawei_agent")  # 重新生成 Prompt
-updater.refresh_knowledge("huawei_agent")  # 刷新知识库
+updater.regenerate_prompt("huawei_agent")  
+updater.refresh_knowledge("huawei_agent") 
 
 
 ```
