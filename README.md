@@ -26,9 +26,9 @@ ProEYP addresses these challenges by instantiating each enterprise as an autonom
 
 The system supports:
 
-- Single-enterprise information access  
-- Dynamic knowledge updating  
-- Cross-enterprise reasoning  
+- Single-enterprise evaluation 
+- Dynamic updating evaluation
+- Cross-enterprise evaluation  
 - User simulation evaluation  
 
 ---
