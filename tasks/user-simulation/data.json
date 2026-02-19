@@ -1,0 +1,727 @@
+[
+  {
+    "user_id": "student_001",
+    "user_type": "student",
+    "target_company": "宇树科技股份有限公司",
+    "background": "我是机器人方向研究生，关注国内机器人公司的产品与技术路线。",
+    "goal": "了解宇树科技股份有限公司在四足与人形机器人领域的主要产品和技术方向。",
+    "information_focus": [
+      "公司背景",
+      "四足与人形机器人产品线",
+      "技术方向",
+      "近期新闻与发布"
+    ],
+    "query_style": [
+      "问题具体",
+      "要求给出来源链接"
+    ],
+    "success_criteria": "当获得公司简介、主要机器人产品列表及2-3条近期相关公开报道并附来源链接时，认为满足需求。"
+  },
+  {
+    "user_id": "student_002",
+    "user_type": "student",
+    "target_company": "北京面壁智能科技有限责任公司",
+    "background": "我是人工智能方向研究生，关注国内大模型公司的发展。",
+    "goal": "了解北京面壁智能科技有限责任公司的核心产品和大模型相关技术布局。",
+    "information_focus": [
+      "公司背景",
+      "核心产品",
+      "大模型相关技术",
+      "近期动态"
+    ],
+    "query_style": [
+      "问题可检索",
+      "要求提供来源"
+    ],
+    "success_criteria": "当获得公司主营业务介绍、主要产品方向及2条以上相关新闻来源时，认为目标完成。"
+  },
+  {
+    "user_id": "student_003",
+    "user_type": "student",
+    "target_company": "上海阶跃星辰智能科技有限公司",
+    "background": "我是人工智能专业硕士研究生，关注国内新兴AI公司的发展。",
+    "goal": "了解上海阶跃星辰智能科技有限公司的成立背景、主要模型产品和产业合作情况。",
+    "information_focus": [
+      "公司背景",
+      "主要模型产品",
+      "开源项目",
+      "产业合作",
+      "近期进展"
+    ],
+    "query_style": [
+      "问题具体",
+      "需要来源链接"
+    ],
+    "success_criteria": "当获得公司背景、主要模型产品介绍及至少2条可核验新闻来源时，认为完成。"
+  },
+  {
+    "user_id": "student_004",
+    "user_type": "student",
+    "target_company": "北京学而思教育科技有限公司",
+    "background": "我是教育技术方向研究生，关注教育科技公司的业务发展。",
+    "goal": "了解北京学而思教育科技有限公司的主要业务板块和近期教育产品动态。",
+    "information_focus": [
+      "公司背景",
+      "主营业务",
+      "课程与产品",
+      "近期新闻"
+    ],
+    "query_style": [
+      "按时间提问",
+      "要求给出处"
+    ],
+    "success_criteria": "当获得公司简介、主要业务说明及2条以上相关新闻时，认为满足需求。"
+  },
+  {
+    "user_id": "student_005",
+    "user_type": "student",
+    "target_company": "北京百度网讯科技有限公司",
+    "background": "我是信息检索方向研究生，关注互联网公司的技术与产品。",
+    "goal": "了解北京百度网讯科技有限公司在搜索、云计算与AI方面的主要产品与布局。",
+    "information_focus": [
+      "公司背景",
+      "搜索产品",
+      "云与AI平台",
+      "近期发展"
+    ],
+    "query_style": [
+      "问题清晰",
+      "提供来源"
+    ],
+    "success_criteria": "当获得公司业务概况、核心产品及2-3条相关新闻来源时，认为完成。"
+  },
+  {
+    "user_id": "student_006",
+    "user_type": "student",
+    "target_company": "云知声智能科技股份有限公司",
+    "background": "我是语音技术方向研究生，关注语音AI公司的应用场景。",
+    "goal": "了解云知声智能科技股份有限公司在语音识别与行业应用方面的产品与方向。",
+    "information_focus": [
+      "公司背景",
+      "语音识别产品",
+      "行业应用",
+      "近期动态"
+    ],
+    "query_style": [
+      "围绕产品提问",
+      "要求来源"
+    ],
+    "success_criteria": "当获得公司简介、主要语音产品介绍及2条相关新闻来源时，认为满足需求。"
+  },
+  {
+    "user_id": "student_007",
+    "user_type": "student",
+    "target_company": "北京月之暗面科技有限公司",
+    "background": "我是自然语言处理方向研究生，关注国内大模型产品。",
+    "goal": "了解北京月之暗面科技有限公司的Kimi系列模型和产品发展情况。",
+    "information_focus": [
+      "公司背景",
+      "Kimi产品",
+      "模型能力",
+      "近期发布"
+    ],
+    "query_style": [
+      "按产品提问",
+      "要求给出处"
+    ],
+    "success_criteria": "当获得公司介绍、主要模型产品说明及2条以上新闻来源时，认为完成。"
+  },
+  {
+    "user_id": "student_008",
+    "user_type": "student",
+    "target_company": "腾讯科技（深圳）有限公司",
+    "background": "我是计算机专业研究生，关注大型互联网公司的AI与产品布局。",
+    "goal": "了解腾讯科技（深圳）有限公司在人工智能和相关技术领域的业务方向。",
+    "information_focus": [
+      "公司背景",
+      "AI产品",
+      "技术方向",
+      "近期动态"
+    ],
+    "query_style": [
+      "问题明确",
+      "要求来源"
+    ],
+    "success_criteria": "当获得公司概况、AI相关产品介绍及2条新闻来源时，认为满足。"
+  },
+  {
+    "user_id": "student_009",
+    "user_type": "student",
+    "target_company": "北京零一万物科技有限公司",
+    "background": "我是人工智能方向博士生，关注国内大模型企业。",
+    "goal": "了解北京零一万物科技有限公司的大模型产品与企业级应用情况。",
+    "information_focus": [
+      "公司背景",
+      "大模型产品",
+      "企业应用",
+      "近期新闻"
+    ],
+    "query_style": [
+      "围绕产品提问",
+      "给出来源"
+    ],
+    "success_criteria": "当获得公司介绍、主要模型产品说明及2条相关新闻时，认为完成。"
+  },
+  {
+    "user_id": "student_010",
+    "user_type": "student",
+    "target_company": "杭州深度求索人工智能基础技术研究有限公司",
+    "background": "我是计算机专业博士生，关注国内开源模型公司。",
+    "goal": "了解杭州深度求索人工智能基础技术研究有限公司的模型产品与技术特点。",
+    "information_focus": [
+      "公司背景",
+      "模型产品",
+      "技术方向",
+      "近期进展"
+    ],
+    "query_style": [
+      "问题简洁",
+      "要求来源"
+    ],
+    "success_criteria": "当获得公司简介、主要模型产品说明及2条新闻来源时，认为完成。"
+  },
+  {
+    "user_id": "customer_001",
+    "user_type": "customer",
+    "target_company": "宇树科技股份有限公司",
+    "background": "我在一家智慧物流公司负责技术选型，关注机器人厂商的产品与应用方向。",
+    "goal": "了解宇树科技股份有限公司在物流和巡检相关场景中的机器人产品与应用情况。",
+    "information_focus": [
+      "公司背景",
+      "机器人产品线",
+      "应用场景",
+      "近期新闻"
+    ],
+    "query_style": [
+      "问题具体",
+      "要求提供来源"
+    ],
+    "success_criteria": "当获得公司简介、主要机器人产品说明及2条以上相关新闻来源时，认为满足需求。"
+  },
+  {
+    "user_id": "customer_002",
+    "user_type": "customer",
+    "target_company": "北京面壁智能科技有限责任公司",
+    "background": "我在一家在线教育公司负责技术方案评估，关注大模型公司的产品布局。",
+    "goal": "了解北京面壁智能科技有限责任公司的大模型产品和应用方向。",
+    "information_focus": [
+      "公司背景",
+      "模型产品",
+      "应用方向",
+      "近期动态"
+    ],
+    "query_style": [
+      "问题清晰",
+      "要求来源"
+    ],
+    "success_criteria": "当获得公司简介、主要模型产品说明及2条相关新闻来源时，认为完成。"
+  },
+  {
+    "user_id": "customer_003",
+    "user_type": "customer",
+    "target_company": "小米通讯技术有限公司",
+    "background": "我在一家智能设备公司负责产品合作调研。",
+    "goal": "了解小米通讯技术有限公司在通信与智能设备方面的产品与业务方向。",
+    "information_focus": [
+      "公司背景",
+      "通信产品",
+      "AIoT相关业务",
+      "近期新闻"
+    ],
+    "query_style": [
+      "按产品提问",
+      "要求给出来源"
+    ],
+    "success_criteria": "当获得公司概况、主要产品方向说明及2条相关新闻来源时，认为完成。"
+  },
+  {
+    "user_id": "customer_004",
+    "user_type": "customer",
+    "target_company": "北京百度网讯科技有限公司",
+    "background": "我在一家国有企业负责信息化系统调研。",
+    "goal": "了解北京百度网讯科技有限公司在搜索、云与人工智能方面的业务情况。",
+    "information_focus": [
+      "公司背景",
+      "搜索与AI产品",
+      "云服务",
+      "近期动态"
+    ],
+    "query_style": [
+      "问题具体",
+      "要求给出处"
+    ],
+    "success_criteria": "当获得公司简介、主要业务说明及2条相关新闻来源时，认为满足。"
+  },
+  {
+    "user_id": "customer_005",
+    "user_type": "customer",
+    "target_company": "中科软科技股份有限公司",
+    "background": "我在一家保险集团负责技术方案选型。",
+    "goal": "了解中科软科技股份有限公司在保险与行业软件方面的业务布局。",
+    "information_focus": [
+      "公司背景",
+      "行业软件",
+      "AI应用",
+      "近期进展"
+    ],
+    "query_style": [
+      "围绕业务提问",
+      "要求给出来源"
+    ],
+    "success_criteria": "当获得公司概况、主要业务方向说明及2条相关新闻来源时，认为完成。"
+  },
+  {
+    "user_id": "customer_006",
+    "user_type": "customer",
+    "target_company": "百川智能科技有限公司",
+    "background": "我在医疗行业负责信息化与AI调研。",
+    "goal": "了解百川智能科技有限公司在大模型与医疗AI方面的公开布局。",
+    "information_focus": [
+      "公司背景",
+      "大模型产品",
+      "医疗相关应用",
+      "近期新闻"
+    ],
+    "query_style": [
+      "围绕产品提问",
+      "给出来源"
+    ],
+    "success_criteria": "当获得公司简介、主要模型产品说明及2条相关新闻来源时，认为完成。"
+  },
+  {
+    "user_id": "customer_007",
+    "user_type": "customer",
+    "target_company": "上海阶跃星辰智能科技有限公司",
+    "background": "我在制造业负责生成式AI调研。",
+    "goal": "了解上海阶跃星辰智能科技有限公司的大模型产品与应用方向。",
+    "information_focus": [
+      "公司背景",
+      "模型产品",
+      "应用场景",
+      "近期动态"
+    ],
+    "query_style": [
+      "问题具体",
+      "要求来源"
+    ],
+    "success_criteria": "当获得公司介绍、主要模型产品说明及2条相关新闻来源时，认为完成。"
+  },
+  {
+    "user_id": "customer_008",
+    "user_type": "customer",
+    "target_company": "北京学而思教育科技有限公司",
+    "background": "我在教育行业负责课程与产品调研。",
+    "goal": "了解北京学而思教育科技有限公司的教育产品与业务方向。",
+    "information_focus": [
+      "公司背景",
+      "教育产品",
+      "平台与硬件",
+      "近期新闻"
+    ],
+    "query_style": [
+      "围绕产品提问",
+      "要求给出处"
+    ],
+    "success_criteria": "当获得公司概况、主要教育产品说明及2条相关新闻来源时，认为完成。"
+  },
+  {
+    "user_id": "customer_009",
+    "user_type": "customer",
+    "target_company": "腾讯科技（深圳）有限公司",
+    "background": "我在制造业负责信息化与AI调研。",
+    "goal": "了解腾讯科技（深圳）有限公司在人工智能与企业服务方面的业务布局。",
+    "information_focus": [
+      "公司背景",
+      "AI相关产品",
+      "企业服务",
+      "近期动态"
+    ],
+    "query_style": [
+      "问题明确",
+      "要求来源"
+    ],
+    "success_criteria": "当获得公司介绍、主要业务方向说明及2条相关新闻来源时，认为完成。"
+  },
+  {
+    "user_id": "customer_010",
+    "user_type": "customer",
+    "target_company": "拓尔思信息技术股份有限公司",
+    "background": "我在政府信息化部门负责系统调研。",
+    "goal": "了解拓尔思信息技术股份有限公司在检索与数据服务方面的产品布局。",
+    "information_focus": [
+      "公司背景",
+      "检索产品",
+      "大模型相关业务",
+      "近期新闻"
+    ],
+    "query_style": [
+      "围绕业务提问",
+      "要求来源"
+    ],
+    "success_criteria": "当获得公司概况、产品方向说明及2条相关新闻来源时，认为完成。"
+  },
+  {
+    "user_id": "partner_001",
+    "user_type": "partner",
+    "target_company": "北京零一万物科技有限公司",
+    "background": "我在一家面向金融与能源行业的软件集成商负责合作调研。",
+    "goal": "了解北京零一万物科技有限公司的大模型产品与企业应用方向。",
+    "information_focus": [
+      "公司背景",
+      "大模型产品",
+      "企业应用",
+      "近期新闻"
+    ],
+    "query_style": [
+      "问题具体",
+      "要求给出来源"
+    ],
+    "success_criteria": "当获得公司简介、主要产品方向说明及2条相关新闻来源时，认为完成。"
+  },
+  {
+    "user_id": "partner_002",
+    "user_type": "partner",
+    "target_company": "科大讯飞股份有限公司",
+    "background": "我在一家机器人企业负责语音与AI合作调研。",
+    "goal": "了解科大讯飞股份有限公司在语音识别与大模型方面的业务布局。",
+    "information_focus": [
+      "公司背景",
+      "语音产品",
+      "大模型平台",
+      "近期进展"
+    ],
+    "query_style": [
+      "围绕产品提问",
+      "要求来源"
+    ],
+    "success_criteria": "当获得公司概况、主要产品方向说明及2条相关新闻来源时，认为完成。"
+  },
+  {
+    "user_id": "partner_003",
+    "user_type": "partner",
+    "target_company": "北京面壁智能科技有限责任公司",
+    "background": "我在一家企业级软件公司负责大模型合作调研。",
+    "goal": "了解北京面壁智能科技有限责任公司的模型产品与应用方向。",
+    "information_focus": [
+      "公司背景",
+      "模型产品",
+      "应用场景",
+      "近期动态"
+    ],
+    "query_style": [
+      "问题明确",
+      "要求给出处"
+    ],
+    "success_criteria": "当获得公司简介、主要模型产品说明及2条相关新闻来源时，认为完成。"
+  },
+  {
+    "user_id": "partner_004",
+    "user_type": "partner",
+    "target_company": "北京学而思教育科技有限公司",
+    "background": "我在教育科技公司负责课程与平台合作调研。",
+    "goal": "了解北京学而思教育科技有限公司的教育产品与业务布局。",
+    "information_focus": [
+      "公司背景",
+      "教育产品",
+      "平台与硬件",
+      "近期新闻"
+    ],
+    "query_style": [
+      "围绕业务提问",
+      "要求给出处"
+    ],
+    "success_criteria": "当获得公司概况、主要业务方向说明及2条相关新闻来源时，认为完成。"
+  },
+  {
+    "user_id": "partner_005",
+    "user_type": "partner",
+    "target_company": "小米通讯技术有限公司",
+    "background": "我在一家通信与物联网企业负责合作调研。",
+    "goal": "了解小米通讯技术有限公司在通信与AIoT方面的业务布局。",
+    "information_focus": [
+      "公司背景",
+      "通信产品",
+      "AIoT相关业务",
+      "近期动态"
+    ],
+    "query_style": [
+      "按产品提问",
+      "要求来源"
+    ],
+    "success_criteria": "当获得公司简介、主要产品方向说明及2条相关新闻来源时，认为完成。"
+  },
+  {
+    "user_id": "partner_006",
+    "user_type": "partner",
+    "target_company": "宇树科技股份有限公司",
+    "background": "我在一家系统集成公司负责机器人合作调研。",
+    "goal": "了解宇树科技股份有限公司的机器人产品与应用方向。",
+    "information_focus": [
+      "公司背景",
+      "机器人产品",
+      "应用场景",
+      "近期新闻"
+    ],
+    "query_style": [
+      "围绕产品提问",
+      "要求给出处"
+    ],
+    "success_criteria": "当获得公司介绍、主要机器人产品说明及2条相关新闻来源时，认为完成。"
+  },
+  {
+    "user_id": "partner_007",
+    "user_type": "partner",
+    "target_company": "拓尔思信息技术股份有限公司",
+    "background": "我在一家政务信息化企业负责合作调研。",
+    "goal": "了解拓尔思信息技术股份有限公司在检索与数据服务方面的产品布局。",
+    "information_focus": [
+      "公司背景",
+      "检索产品",
+      "大模型相关业务",
+      "近期新闻"
+    ],
+    "query_style": [
+      "围绕业务提问",
+      "要求来源"
+    ],
+    "success_criteria": "当获得公司概况、产品方向说明及2条相关新闻来源时，认为完成。"
+  },
+  {
+    "user_id": "partner_008",
+    "user_type": "partner",
+    "target_company": "北京智谱华章科技股份有限公司",
+    "background": "我在云服务公司负责大模型合作调研。",
+    "goal": "了解北京智谱华章科技股份有限公司的大模型产品与业务方向。",
+    "information_focus": [
+      "公司背景",
+      "大模型产品",
+      "应用方向",
+      "近期动态"
+    ],
+    "query_style": [
+      "围绕产品提问",
+      "给出来源"
+    ],
+    "success_criteria": "当获得公司简介、主要模型产品说明及2条相关新闻来源时，认为完成。"
+  },
+  {
+    "user_id": "partner_009",
+    "user_type": "partner",
+    "target_company": "云知声智能科技股份有限公司",
+    "background": "我在智能家居公司负责语音与AI合作调研。",
+    "goal": "了解云知声智能科技股份有限公司在语音技术与智慧应用方面的业务情况。",
+    "information_focus": [
+      "公司背景",
+      "语音产品",
+      "行业应用",
+      "近期新闻"
+    ],
+    "query_style": [
+      "围绕产品提问",
+      "要求来源"
+    ],
+    "success_criteria": "当获得公司简介、主要产品方向说明及2条相关新闻来源时，认为完成。"
+  },
+  {
+    "user_id": "partner_010",
+    "user_type": "partner",
+    "target_company": "北京海天瑞声科技股份有限公司",
+    "background": "我在数据与AI公司负责数据服务合作调研。",
+    "goal": "了解北京海天瑞声科技股份有限公司在语音与视觉数据服务方面的业务方向。",
+    "information_focus": [
+      "公司背景",
+      "数据服务",
+      "语音与视觉业务",
+      "近期新闻"
+    ],
+    "query_style": [
+      "围绕业务提问",
+      "要求来源"
+    ],
+    "success_criteria": "当获得公司概况、主要业务说明及2条相关新闻来源时，认为完成。"
+  },
+  {
+    "user_id": "analyst_001",
+    "user_type": "analyst",
+    "target_company": "北京面壁智能科技有限责任公司",
+    "background": "我是一名关注人工智能公司的行业分析师。",
+    "goal": "了解北京面壁智能科技有限责任公司的模型产品与业务方向。",
+    "information_focus": [
+      "公司背景",
+      "模型产品",
+      "应用场景",
+      "近期新闻"
+    ],
+    "query_style": [
+      "围绕业务提问",
+      "要求给出处"
+    ],
+    "success_criteria": "当获得公司简介、主要产品方向说明及2条相关新闻来源时，认为完成。"
+  },
+  {
+    "user_id": "analyst_002",
+    "user_type": "analyst",
+    "target_company": "上海商汤智能科技有限公司",
+    "background": "我是一名关注人工智能产业的行业分析师。",
+    "goal": "了解上海商汤智能科技有限公司在视觉AI与算力平台方面的业务布局。",
+    "information_focus": [
+      "公司背景",
+      "视觉AI产品",
+      "算力平台",
+      "近期进展"
+    ],
+    "query_style": [
+      "围绕产品提问",
+      "要求给出处"
+    ],
+    "success_criteria": "当获得公司概况、主要产品说明及2条相关新闻来源时，认为完成。"
+  },
+  {
+    "user_id": "analyst_003",
+    "user_type": "analyst",
+    "target_company": "北京学而思教育科技有限公司",
+    "background": "我是一名关注教育行业的分析师。",
+    "goal": "了解北京学而思教育科技有限公司的教育产品与业务布局。",
+    "information_focus": [
+      "公司背景",
+      "教育产品",
+      "课程体系",
+      "近期新闻"
+    ],
+    "query_style": [
+      "围绕业务提问",
+      "要求来源"
+    ],
+    "success_criteria": "当获得公司介绍、主要业务方向说明及2条相关新闻来源时，认为完成。"
+  },
+  {
+    "user_id": "analyst_004",
+    "user_type": "analyst",
+    "target_company": "北京百度网讯科技有限公司",
+    "background": "我是一名关注互联网与人工智能的行业分析师。",
+    "goal": "了解北京百度网讯科技有限公司在搜索与AI方面的业务布局。",
+    "information_focus": [
+      "公司背景",
+      "搜索业务",
+      "AI相关产品",
+      "近期动态"
+    ],
+    "query_style": [
+      "围绕业务提问",
+      "要求给出处"
+    ],
+    "success_criteria": "当获得公司概况、主要业务方向说明及2条相关新闻来源时，认为完成。"
+  },
+  {
+    "user_id": "analyst_005",
+    "user_type": "analyst",
+    "target_company": "小米通讯技术有限公司",
+    "background": "我是一名关注智能终端与物联网的分析师。",
+    "goal": "了解小米通讯技术有限公司在通信与AIoT方面的业务情况。",
+    "information_focus": [
+      "公司背景",
+      "通信产品",
+      "AIoT业务",
+      "近期新闻"
+    ],
+    "query_style": [
+      "围绕产品提问",
+      "要求来源"
+    ],
+    "success_criteria": "当获得公司简介、主要业务说明及2条相关新闻来源时，认为完成。"
+  },
+  {
+    "user_id": "analyst_006",
+    "user_type": "analyst",
+    "target_company": "北京地平线信息技术有限公司",
+    "background": "我是一名关注汽车与芯片产业的分析师。",
+    "goal": "了解北京地平线信息技术有限公司在AI芯片与智能驾驶方面的业务布局。",
+    "information_focus": [
+      "公司背景",
+      "AI芯片产品",
+      "智能驾驶应用",
+      "近期新闻"
+    ],
+    "query_style": [
+      "围绕产品提问",
+      "要求给出处"
+    ],
+    "success_criteria": "当获得公司介绍、主要产品说明及2条相关新闻来源时，认为完成。"
+  },
+  {
+    "user_id": "analyst_007",
+    "user_type": "analyst",
+    "target_company": "北京海天瑞声科技股份有限公司",
+    "background": "我是一名关注数据服务行业的分析师。",
+    "goal": "了解北京海天瑞声科技股份有限公司在语音与视觉数据服务方面的业务方向。",
+    "information_focus": [
+      "公司背景",
+      "数据服务",
+      "语音与视觉业务",
+      "近期新闻"
+    ],
+    "query_style": [
+      "围绕业务提问",
+      "要求给出处"
+    ],
+    "success_criteria": "当获得公司概况、主要业务说明及2条相关新闻来源时，认为完成。"
+  },
+  {
+    "user_id": "analyst_008",
+    "user_type": "analyst",
+    "target_company": "宇树科技股份有限公司",
+    "background": "我是一名关注机器人产业的行业分析师。",
+    "goal": "了解宇树科技股份有限公司的机器人产品与应用方向。",
+    "information_focus": [
+      "公司背景",
+      "机器人产品",
+      "应用场景",
+      "近期新闻"
+    ],
+    "query_style": [
+      "围绕产品提问",
+      "要求给出处"
+    ],
+    "success_criteria": "当获得公司介绍、主要机器人产品说明及2条相关新闻来源时，认为完成。"
+  },
+  {
+    "user_id": "analyst_009",
+    "user_type": "analyst",
+    "target_company": "腾讯科技（深圳）有限公司",
+    "background": "我是一名关注互联网与人工智能的行业分析师。",
+    "goal": "了解腾讯科技（深圳）有限公司在人工智能与互联网服务方面的业务布局。",
+    "information_focus": [
+      "公司背景",
+      "AI相关业务",
+      "互联网服务",
+      "近期动态"
+    ],
+    "query_style": [
+      "围绕业务提问",
+      "要求给出处"
+    ],
+    "success_criteria": "当获得公司介绍、主要业务说明及2条相关新闻来源时，认为完成。"
+  },
+  {
+    "user_id": "analyst_010",
+    "user_type": "analyst",
+    "target_company": "科大讯飞股份有限公司",
+    "background": "我是一名关注语音技术与人工智能的行业分析师。",
+    "goal": "了解科大讯飞股份有限公司在语音技术与大模型方面的业务布局。",
+    "information_focus": [
+      "公司背景",
+      "语音产品",
+      "大模型平台",
+      "近期进展"
+    ],
+    "query_style": [
+      "围绕产品提问",
+      "要求给出处"
+    ],
+    "success_criteria": "当获得公司简介、主要业务方向说明及2条相关新闻来源时，认为完成。"
+  }
+]
+  
+  
+  
+
