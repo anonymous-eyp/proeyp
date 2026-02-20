@@ -5,17 +5,6 @@ ProEYP is a large language model (LLM)-powered enterprise yellow pages (EYP) sys
 
 ---
 
-## 📌 Overview
-
-The system supports:
-
-- Single-enterprise evaluation 
-- Dynamic updating evaluation
-- Cross-enterprise evaluation  
-- User simulation evaluation  
-
----
-
 
 ## 📊 Benchmark
 
