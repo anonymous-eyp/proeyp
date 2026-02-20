@@ -1,16 +1,7 @@
 # ProEYP  
 **From Passive Access to Proactive Interaction: Building LLM-powered Enterprise Yellow Pages at Scale**
 
-ProEYP is a large language model (LLM)-powered enterprise yellow pages (EYP) system that reformulates enterprise information access from passive search to proactive interaction.
-
-It enables:
-
-- Automated construction of enterprise agents from public sources  
-- Continuous updating of enterprise knowledge over time  
-- Proactive interaction via multi-turn, goal-driven dialogue  
-- Scalable deployment across large numbers of enterprises  
-
-This repository contains the code and datasets used in our paper.
+ProEYP is a large language model (LLM)-powered enterprise yellow pages (EYP) system that reformulates enterprise information access from passive search to proactive interaction. This repository contains the code and datasets used in our paper.
 
 ---
 
@@ -47,46 +38,4 @@ We evaluate ProEYP on a unified benchmark covering four tasks:
 
 
 ---
-
-
-## ⚙️ Agent Test
-
-
-### Agent Build
-
-```
-from core.agent_creator import AgentCreator
-
-creator = AgentCreator()
-creator.create_agent(
-    name="huawei_agent",
-    company="华为",
-    namespace="huawei",
-    doc_path="./data/huawei_intro.txt",
-    knowledge_path="./data/huawei_knowledge.txt"
-)
-```
-
-### Agent Update
-```
-from core.agent_updater import AgentUpdater
-
-updater = AgentUpdater()
-updater.regenerate_prompt("huawei_agent")  
-updater.refresh_knowledge("huawei_agent") 
-
-
-```
-
-### 🤖  Agent Chat
-```
-from core.agent_dialogue import AgentDialogue
-
-dialogue = AgentDialogue()
-response = dialogue.chat("huawei_agent", "盘古大模型的技术优势是什么？")
-print(response)
-
-```
-
-
 
