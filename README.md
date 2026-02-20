@@ -7,14 +7,6 @@ ProEYP is a large language model (LLM)-powered enterprise yellow pages (EYP) sys
 
 ## 📌 Overview
 
-Traditional enterprise yellow pages suffer from:
-
-- Passive information access  
-- Static enterprise information  
-- Difficult to scale  
-
-ProEYP addresses these challenges by instantiating each enterprise as an autonomous LLM-powered agent with a continuously maintained knowledge state.
-
 The system supports:
 
 - Single-enterprise evaluation 
