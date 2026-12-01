@@ -1,22 +1,70 @@
-# ProEYP  
-**From Passive Access to Proactive Interaction: Building LLM-powered Enterprise Yellow Pages at Scale**
-
-ProEYP is a large language model (LLM)-powered enterprise yellow pages (EYP) system that reformulates enterprise information access from passive search to proactive interaction. This repository contains the code and datasets used in our paper.
-
----
+# ProEYP
 
 
-## 📊 Benchmark
+## Overview
 
-We evaluate ProEYP on a unified benchmark covering four tasks:
+ProEYP is a large language model-powered enterprise yellow 
+pages system that explores the transition from passive 
+information access to proactive interaction. The framework 
+integrates enterprise knowledge construction, continuous 
+knowledge updating, and agent-based enterprise interaction.
 
-| Task              | Description                                         | Data Path                                |
-|-------------------|-----------------------------------------------------|-------------------------------------|
-| Single-Enterprise | Enterprise-specific QA                              | tasks/single-enterprise/data.json   |
-| Dynamic Updating  | Incorporation of newly released enterprise information | tasks/dynamic-updating/data.json    |
-| Cross-Enterprise  | Reasoning over multiple enterprises                 | tasks/cross-enterprise/data.json    |
-| User Simulation   | Goal-driven interactive evaluation                  | tasks/user-simulation/data.json     |
+## Core Ideas
 
+- **Enterprise Knowledge Construction.** ProEYP collects, 
+  extracts, and organizes information from diverse public 
+  sources, including official websites, business registries, 
+  news, and social media. The collected information is 
+  organized into an enterprise-centric knowledge representation 
+  and indexed in an enterprise-specific vector store to 
+  support information retrieval and question answering.
 
----
+- **Enterprise Knowledge Updating.** ProEYP continuously 
+  maintains enterprise knowledge by examining temporal 
+  information, semantic relationships, and information scope. 
+  The update process distinguishes new information, duplicate 
+  records, changed facts, and conflicting information while 
+  retaining relevant provenance and historical knowledge.
 
+- **Enterprise Interaction.** The enterprise agent integrates 
+  user questions, conversation history, and enterprise 
+  knowledge to retrieve relevant information and generate 
+  responses. It supports complex question decomposition, 
+  cross-enterprise information integration, and comparative 
+  analysis for scenarios such as partner discovery, supplier 
+  selection, and market information access.
+
+## Task Settings
+
+ProEYP is evaluated across four complementary task settings:
+
+1. **Single-enterprise Question Answering:** Evaluates the 
+   ability to answer factual questions about individual 
+   enterprises.
+
+2. **Dynamic Updating:** Evaluates the ability to incorporate 
+   newly released enterprise information.
+
+3. **Cross-enterprise Reasoning:** Evaluates the ability to 
+   integrate information and reason across multiple enterprises.
+
+4. **User Simulation:** Evaluates multi-turn, goal-driven 
+   enterprise information acquisition.
+
+## Repository Contents
+
+This repository provides the core implementation of ProEYP, 
+evaluation components, and public task data.
+
+- **Core Implementation**
+  - `core/`, `knowledge/`, `utils/`
+  - Enterprise agents, knowledge storage and updating, 
+    information retrieval, and dialogue interaction.
+
+- **Evaluation Components**
+  - `evaluation/`
+  - Evaluation metrics and rating prompts.
+
+- **Task Data**
+  - `tasks/`
+  - Public data for all four task settings.
