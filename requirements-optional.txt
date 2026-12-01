@@ -1,0 +1,5 @@
+# Only needed for optional OpenAI/Zhipu/Brave collection or prompt generation.
+langchain-openai==1.1.7
+langchain-community==0.4.1
+zhipuai==2.1.5.20250825
+requests==2.32.5
